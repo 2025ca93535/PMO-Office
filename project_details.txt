@@ -1,0 +1,5 @@
+PMO Office - Project Details
+
+Project 1: Office Inventory Management
+Project 2: Resource Planning
+Project 3: Project Monitoring
